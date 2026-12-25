@@ -82,6 +82,6 @@
 
 <h3 align="center">
 
-⭐ <i>"Code. Learn. Build. Repeat."</i>
+⭐ <i>"Build Secure protect!!"</i>
 
 </h3>
